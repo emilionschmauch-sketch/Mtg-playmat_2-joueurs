@@ -442,7 +442,7 @@ body.game-over{
 
     <div id="remoteConnectionPanel" class="remote-connection-panel" style="display:none">
       <label>Adresse du serveur WebSocket
-        <input id="remoteServerUrl" type="url" autocomplete="url" value="wss://mtg-playmat2-joueurs-production.up.railway.app/ws">
+        <input id="remoteServerUrl" type="url" autocomplete="url" value="wss://mtg-playmat-2-joueurs.onrender.com/ws">
       </label>
       <label>Code de salle
         <input id="remoteRoomCode" type="text" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" autocomplete="off" placeholder="Ex. 4821">
@@ -1282,7 +1282,7 @@ body.game-over{
   document.getElementById('addRemotePlayerBtn').classList.toggle('btn_utilise');
    const panel = $('remoteConnectionPanel');
    panel.style.display = panel.style.display === 'none' ? 'flex' : 'none';
-   if(!$('remoteServerUrl').value) $('remoteServerUrl').value = 'wss://mtg-playmat2-joueurs-production.up.railway.app/ws';
+   if(!$('remoteServerUrl').value) $('remoteServerUrl').value = 'wss://mtg-playmat-2-joueurs.onrender.com/ws';
    if(!$('remotePlayerName').value) $('remotePlayerName').value = `Joueur ${Math.floor(Math.random() * 90) + 10}`;
  });
  $('generateRoomBtn').addEventListener('click', () => {
